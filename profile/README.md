@@ -26,4 +26,3 @@
 
 - **Website**: [kikouza.com](https://kikouza.com)
 - **General Inquiries**: `contact@kikouza.com`
-- **Studio**: `studio@kikouza.com`
